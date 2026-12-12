@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>48-Hour Power BI &amp; Reporting Automation Sprint — Prakhar Sharma (UK)</title>
+  <meta name="description" content="Turn messy weekly Excel/CSV/CRM sheets into a 1-click automated Power BI or Power Query dashboard in 48 hours. Fixed £550 fee. Free 2-minute spreadsheet audit first." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #05080f; --card: rgba(12, 18, 32, 0.85); --border: rgba(148, 163, 184, 0.16);
+      --text: #f1f5f9; --muted: #94a3b8; --emerald: #10b981; --cyan: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; line-height: 1.55;
+      background-image: radial-gradient(rgba(148,163,184,0.12) 1px, transparent 1px);
+      background-size: 26px 26px;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 28px 20px 64px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 36px; gap: 12px; flex-wrap: wrap; }
+    .brand { font-family: 'JetBrains Mono', monospace; font-weight: 700; color: #fff; text-decoration: none; font-size: 0.92rem; }
+    .brand span { color: var(--emerald); }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem; color: #6ee7b7; background: rgba(16,185,129,0.12);
+      border: 1px solid rgba(16,185,129,0.3); padding: 5px 12px; border-radius: 999px;
+    }
+    .hero {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+      padding: 34px 30px; margin-bottom: 22px; backdrop-filter: blur(12px);
+    }
+    h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.85rem, 3.6vw, 2.7rem); line-height: 1.12; margin: 14px 0; }
+    .grad { background: linear-gradient(90deg, #34d399, #38bdf8, #a78bfa); -webkit-background-clip: text; color: transparent; }
+    .lead { color: var(--muted); font-size: 1rem; max-width: 64ch; margin-bottom: 22px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 10px;
+      font-weight: 700; font-size: 0.92rem; text-decoration: none; transition: transform 0.16s;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: linear-gradient(135deg, #10b981, #06b6d4); color: #041014; }
+    .btn-ghost { background: rgba(15,23,42,0.8); color: #fff; border: 1px solid var(--border); }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 22px 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+    .kicker { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--cyan); margin-bottom: 6px; letter-spacing: 0.05em; }
+    .card h3 { font-family: 'Space Grotesk', sans-serif; font-size: 1.05rem; margin-bottom: 8px; }
+    .card p, .card li { font-size: 0.86rem; color: var(--muted); }
+    .card ul { list-style: none; display: flex; flex-direction: column; gap: 7px; margin-top: 8px; }
+    .card li::before { content: "▸ "; color: var(--emerald); }
+    .price-box {
+      display: grid; grid-template-columns: 1.3fr 1fr; gap: 18px; align-items: center;
+      background: linear-gradient(135deg, rgba(16,185,129,0.1), rgba(56,189,248,0.08));
+      border: 1px solid rgba(16,185,129,0.35); border-radius: 16px; padding: 26px; margin: 26px 0;
+    }
+    .price-num { font-family: 'Space Grotesk', sans-serif; font-size: 2.4rem; font-weight: 700; color: #34d399; }
+    .price-sub { font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; color: #cbd5e1; }
+    .proof-bar {
+      display: flex; flex-wrap: wrap; gap: 18px; padding-top: 16px; margin-top: 18px;
+      border-top: 1px solid var(--border); font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; color: #cbd5e1;
+    }
+    .proof-bar b { color: #fff; }
+    @media (max-width: 760px) { .grid-3, .price-box { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="https://prakharcodee.github.io"><span>~/</span>prakhar-sharma</a>
+      <a class="btn btn-ghost" style="padding:7px 14px;font-size:0.8rem;" href="https://prakharcodee.github.io" target="_blank" rel="noopener">View Live Portfolio ↗</a>
+    </div>
+
+    <section class="hero">
+      <div class="pill">● UK-BASED · 48-HOUR TURNAROUND · 3 DECEMBER SLOTS OPEN</div>
+      <h1>Stop losing 10 hours every week to <span class="grad">manual Excel &amp; CSV reporting.</span></h1>
+      <p class="lead">
+        I turn your messy weekly Excel, Shopify, Bullhorn, or CRM exports into a clean, <b>1-click automated Power BI / Power Query dashboard</b> in 48 hours — fixed fee, zero agency bloat.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:prakharsharma.contact@gmail.com?subject=Free%202-Min%20Spreadsheet%20Audit&body=Hi%20Prakhar%2C%0A%0AWe%20currently%20spend%20time%20manually%20updating%20...%20Happy%20to%20share%20a%20sample%20file%20for%20a%20quick%20audit.">Get a Free 2-Min Spreadsheet Audit →</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/prakhar-sharma-a792b81b8" target="_blank" rel="noopener">Message on LinkedIn ↗</a>
+      </div>
+      <div class="proof-bar">
+        <span><b>-45%</b> weekly BI prep cut (20h → 11h/wk)</span>
+        <span><b>Ex-Mu Sigma</b> Fortune 500 analytics</span>
+        <span><b>MSc Generative AI</b> · Univ. of Exeter (Merit)</span>
+      </div>
+    </section>
+
+    <div class="grid-3">
+      <div class="card">
+        <div class="kicker">FOR UK RECRUITMENT AGENCIES</div>
+        <h3>Consultant KPI &amp; Placement Tracker</h3>
+        <ul>
+          <li>Automate weekly Bullhorn / Excel exports</li>
+          <li>Live pipeline, billings &amp; fill-rate views</li>
+          <li>Zero Monday-morning copy-pasting</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">FOR UK E-COMMERCE BRANDS</div>
+        <h3>Margin, Returns &amp; Cohort Dashboard</h3>
+        <ul>
+          <li>Unify Shopify, ad spend &amp; returns CSVs</li>
+          <li>Spot SKU margin leaks &amp; repeat buyers</li>
+          <li>1-click refresh every Monday morning</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">FOR PROPERTY &amp; ACCOUNTANCY</div>
+        <h3>Client &amp; Portfolio MI Packs</h3>
+        <ul>
+          <li>Clean Power Query / Python data prep</li>
+          <li>Automated validation checks (zero formula breaks)</li>
+          <li>Export-ready PDF / Power BI views</li>
+        </ul>
+      </div>
+    </div>
+
+    <section class="price-box">
+      <div>
+        <div class="kicker">SIMPLE FIXED-PRICE SPRINT</div>
+        <h2 style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;margin-bottom:8px;">48-Hour Reporting Automation Sprint</h2>
+        <p style="color:#cbd5e1;font-size:0.88rem;">
+          <b>How it works:</b> (1) Send 1 anonymised sample spreadsheet → (2) I send back a <b>free 2-minute video</b> showing the exact automated design → (3) Approve &amp; pay 50% upfront → (4) Delivered in 48 hours with a 5-min handover walkthrough.
+        </p>
+      </div>
+      <div style="text-align:left;">
+        <div class="price-num">£550</div>
+        <div class="price-sub">Fixed fee · 50% upfront, 50% on delivery<br/>UK Bank Transfer / Invoice · Zero recurring fees</div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
