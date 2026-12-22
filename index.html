@@ -1,233 +1,122 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prakhar Sharma — UK Data &amp; BI Analyst | SQL · Python · Power BI · Snowflake</title>
-  <meta name="description" content="UK-based Data & BI Analyst (Full UK Right to Work). MSc Generative AI (University of Exeter, Merit) & Fortune 500 consulting analytics (Mu Sigma). Interactive UK FCA Consumer Duty, Power BI, dbt, Snowflake & Python portfolio." />
+  <title>Prakhar Sharma | Data Analyst &amp; Junior AI/ML Engineer</title>
+  <meta name="description" content="Prakhar Sharma. Exeter, UK. MSc Generative AI (University of Exeter, Merit) with 2 years of commercial experience across Mu Sigma and Agrocel in SQL, Power BI, Python, and ML." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
-
-  <!-- Top Sticky Glass Navbar -->
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <span class="brand-prompt">~/</span>prakhar-sharma<span class="cursor-blink">_</span>
-      </a>
-
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="site-name">Prakhar Sharma</a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#showcase">FCA Showcase</a>
-        <a href="#projects">UK Projects</a>
+        <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
-        <a href="#stack">Stack</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
       </nav>
-
-      <div class="nav-actions">
-        <button class="cmd-trigger" id="openCmdPalette" type="button" title="Quick Command Palette (Ctrl+K)">
-          <span>⌘K</span>
-        </button>
-        <a href="assets/Prakhar_Sharma_CV.pdf" download class="btn btn-primary btn-sm">
-          <span>↓</span> Download CV
-        </a>
-      </div>
     </div>
   </header>
 
   <main id="top" class="container">
-    <!-- Hero Bento Grid -->
-    <section class="hero-bento">
-      <div class="bento-card hero-main">
-        <div class="status-pill">
-          <span class="pulse-dot"></span>
-          <span>UK-BASED · FULL UK RIGHT TO WORK · OPEN TO RELOCATE</span>
-        </div>
+    <!-- Intro -->
+    <section class="intro">
+      <p class="eyebrow">Exeter, UK &middot; Open to London, Manchester, or Remote &middot; UK Right to Work</p>
+      <h1>Data Analyst &amp; Junior AI/ML Engineer</h1>
+      <p class="lead">
+        I am an MSc Generative Artificial Intelligence graduate from the University of Exeter (Merit) with 2 years of commercial experience across Mu Sigma and Agrocel. I work with SQL, Python, Power BI, and machine learning to turn messy operational data into clear reporting and working software.
+      </p>
 
-        <p class="terminal-eyebrow">&gt; whoami --role="Data &amp; BI Analyst" --stack="SQL,Python,PowerBI,Snowflake,dbt"</p>
-
-        <h1 class="hero-title">
-          Turning messy data into <span class="text-gradient">governed UK commercial &amp; BI engines.</span>
-        </h1>
-
-        <p class="hero-subtitle">
-          MSc Generative AI (<strong>University of Exeter · Merit</strong>) with 2 years of commercial consulting analytics at <strong>Mu Sigma</strong> &amp; <strong>Agrocel</strong> across Fortune 500 banking and retail/CPG. I build auditable SQL/dbt warehouses, high-speed Power BI DAX models, and automated Python analytics.
-        </p>
-
-        <div class="hero-cta-row">
-          <a href="#showcase" class="btn btn-primary">Inspect Live FCA Build →</a>
-          <a href="assets/Prakhar_Sharma_CV.pdf" download class="btn btn-ghost">1-Page CV (PDF)</a>
-          <a href="https://www.linkedin.com/in/prakhar-sharma-a792b81b8" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn ↗</a>
-          <a href="https://github.com/PrakharCodee" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
-        </div>
-
-        <div class="terminal-strip" aria-label="Live verification telemetry">
-          <div class="t-line"><span class="t-ok">[OK]</span> Commercial Impact: <b>$3M–$6M/hr</b> bank defect exposure remediated · <b>45%</b> faster Power BI prep</div>
-          <div class="t-line"><span class="t-ok">[OK]</span> UK Warehouse Build: <b>22</b> dbt models · <b>103/103</b> automated tests · <b>2,000-draw</b> Monte Carlo</div>
-          <div class="t-line"><span class="t-ok">[OK]</span> UK Leadership: Elected CS Dept Officer, University of Exeter (<b>500+</b> survey rows → <b>2</b> adopted policies)</div>
-        </div>
+      <div class="action-row">
+        <a href="assets/Prakhar_Sharma_CV.pdf" target="_blank" rel="noopener" class="btn btn-primary">Data Analyst CV (PDF)</a>
+        <a href="assets/Prakhar_Sharma_ML_AI_CV.pdf" target="_blank" rel="noopener" class="btn btn-secondary">AI &amp; ML Engineer CV (PDF)</a>
+        <a href="https://github.com/PrakharCodee" target="_blank" rel="noopener" class="btn btn-link">GitHub</a>
+        <a href="https://www.linkedin.com/in/prakhar-sharma-a792b81b8/" target="_blank" rel="noopener" class="btn btn-link">LinkedIn</a>
+        <a href="mailto:prakharsharma.contact@gmail.com" class="btn btn-link">Email</a>
       </div>
 
-      <!-- 4 Instagram-style Glowing Metric Tiles -->
-      <div class="hero-metrics">
-        <div class="bento-card metric-tile accent-emerald">
-          <div class="metric-tag">POWER BI · DAX</div>
-          <div class="metric-val">-45%</div>
-          <div class="metric-desc">Weekly executive BI prep cut from <b>20h → 11h/wk</b> via optimised DAX &amp; Power Query</div>
+      <div class="summary-grid" aria-label="Selected results">
+        <div class="summary-item">
+          <span class="summary-value">20h to 11h</span>
+          <span class="summary-label">Weekly Power BI reporting prep reduced for global retail teams at Mu Sigma.</span>
         </div>
-
-        <div class="bento-card metric-tile accent-cyan">
-          <div class="metric-tag">DATA QUALITY · BANKING</div>
-          <div class="metric-val">$3M–$6M/h</div>
-          <div class="metric-desc">Materiality exposure remediated across <b>42 defects</b> (-30% validation exceptions)</div>
+        <div class="summary-item">
+          <span class="summary-value">30% fewer</span>
+          <span class="summary-label">Data validation errors (100 to 70 per 1,000 records) across 8 banking finance feeds.</span>
         </div>
-
-        <div class="bento-card metric-tile accent-violet">
-          <div class="metric-tag">RETENTION · A/B COHORTS</div>
-          <div class="metric-val">-15%</div>
-          <div class="metric-desc">Relative churn drop (<b>8.0% → 6.8%</b>) across four high-risk Fortune 500 retail segments</div>
+        <div class="summary-item">
+          <span class="summary-value">8.0% to 6.8%</span>
+          <span class="summary-label">Customer churn lowered over two quarters across 4 high-risk retail segments.</span>
         </div>
-
-        <div class="bento-card metric-tile accent-amber">
-          <div class="metric-tag">FORECASTING · XGBOOST</div>
-          <div class="metric-val">-25%</div>
-          <div class="metric-desc">Holdout demand forecast RMSE reduction vs 7-day moving-average baseline</div>
+        <div class="summary-item">
+          <span class="summary-value">25% lower</span>
+          <span class="summary-label">Holdout demand forecast error using XGBoost vs a 7-day moving average baseline.</span>
         </div>
       </div>
     </section>
 
-    <!-- Flagship 10-Second Interactive Visual Showcase -->
-    <section id="showcase" class="section">
-      <div class="section-head">
+    <!-- Featured Walkthrough -->
+    <section class="section" id="featured">
+      <div class="section-header">
         <div>
-          <span class="mono-kicker">01 // FLAGSHIP 10-SECOND PROOF OF WORK</span>
-          <h2>UK FCA Consumer Duty Redress &amp; Early-Warning Engine</h2>
+          <h2>Featured Project: UK FCA Consumer Duty Redress Analysis</h2>
+          <p class="section-sub">PySpark, Snowflake, dbt (22 models, 103 tests), and Power BI across 9 UK banks.</p>
         </div>
-        <a href="https://github.com/PrakharCodee/FCA-Consumer-Duty" target="_blank" rel="noopener" class="repo-pill">
-          github.com/PrakharCodee/FCA-Consumer-Duty ↗
-        </a>
+        <a href="https://github.com/PrakharCodee/FCA-Consumer-Duty" target="_blank" rel="noopener" class="ext-link">View repository &rarr;</a>
       </div>
 
-      <div class="terminal-window bento-card">
-        <div class="terminal-bar">
-          <div class="term-dots">
-            <span class="dot red"></span>
-            <span class="dot yellow"></span>
-            <span class="dot green"></span>
-          </div>
-          <div class="term-title">fca-consumer-duty — PySpark → Snowflake → dbt (22 models, 103 tests) → Power BI</div>
-          <div class="term-tabs" role="tablist">
-            <button class="tab-btn active" data-tab="dashboard" role="tab" aria-selected="true">[01] Live Visual</button>
-            <button class="tab-btn" data-tab="architecture" role="tab" aria-selected="false">[02] Star Schema</button>
-            <button class="tab-btn" data-tab="dax" role="tab" aria-selected="false">[03] Production DAX</button>
-            <button class="tab-btn" data-tab="tests" role="tab" aria-selected="false">[04] dbt QA (103)</button>
-          </div>
+      <div class="card showcase-card">
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-tab="overview" role="tab" aria-selected="true">Overview &amp; Chart</button>
+          <button class="tab-btn" data-tab="dax" role="tab" aria-selected="false">DAX Measures</button>
+          <button class="tab-btn" data-tab="pipeline" role="tab" aria-selected="false">Data Pipeline</button>
         </div>
 
-        <!-- TAB 1: Interactive Dashboard Visual -->
-        <div class="tab-panel active" id="tab-dashboard">
-          <div class="dash-kpi-strip">
-            <div class="dkpi">
-              <span class="dkpi-lbl">DBT MODELS</span>
-              <span class="dkpi-num">22</span>
-              <span class="dkpi-sub">RAW → STG → INT → MARTS</span>
-            </div>
-            <div class="dkpi">
-              <span class="dkpi-lbl">AUTOMATED TESTS</span>
-              <span class="dkpi-num text-emerald">103 / 103</span>
-              <span class="dkpi-sub">Schema + Referential + Range</span>
-            </div>
-            <div class="dkpi">
-              <span class="dkpi-lbl">UK BANKS BENCHMARKED</span>
-              <span class="dkpi-num text-cyan">9</span>
-              <span class="dkpi-sub">Monzo · Revolut · Barclays · Lloyds +5</span>
-            </div>
-            <div class="dkpi">
-              <span class="dkpi-lbl">MONTE CARLO A/B</span>
-              <span class="dkpi-num text-violet">2,000 draws</span>
-              <span class="dkpi-sub">Proactive Remediation £m Savings</span>
-            </div>
-          </div>
-
-          <div class="dash-grid">
-            <div class="chart-card">
-              <div class="chart-head">
+        <div class="tab-panel active" id="tab-overview">
+          <div class="showcase-grid">
+            <div class="chart-panel">
+              <div class="chart-top">
                 <div>
-                  <h3 id="chartMainTitle">UK Public Datasets Modelled · Architecture Scale</h3>
-                  <p class="chart-sub" id="chartMainSub">Toggle between FCA/FOS Conduct-Risk View and GB Carbon 35.35% Reduction Curve</p>
+                  <h3 id="chartTitle">FCA Consumer Duty Warehouse Scope</h3>
+                  <p id="chartSub" class="muted-sm">Verified build counts from github.com/PrakharCodee/FCA-Consumer-Duty</p>
                 </div>
-                <div class="chart-toggle">
-                  <button class="pill-btn active" data-chart="fca">FCA Pipeline</button>
-                  <button class="pill-btn" data-chart="carbon">GB Carbon (-35.35%)</button>
+                <div class="toggle-group">
+                  <button class="chip-btn active" data-chart="fca" type="button">FCA Warehouse</button>
+                  <button class="chip-btn" data-chart="carbon" type="button">GB Carbon Study</button>
                 </div>
               </div>
-              <div class="chart-wrap">
-                <canvas id="flagshipChart"></canvas>
+              <div class="chart-box">
+                <canvas id="projectChart"></canvas>
               </div>
             </div>
 
-            <div class="insight-stack">
-              <div class="insight-box">
-                <div class="insight-kicker">PROBLEM SOLVED</div>
-                <p>UK banks face escalating FCA Consumer Duty scrutiny when complaint velocity surges after Bank of England rate shifts. Most teams track FCA &amp; FOS metrics in disconnected spreadsheets.</p>
+            <div class="notes-panel">
+              <div class="note-block">
+                <h4>What it solves</h4>
+                <p>UK retail banks track FCA complaints, Financial Ombudsman Service (FOS) uphold rates, and Bank of England macro shifts in separate files. This project puts all three public feeds into one clean warehouse.</p>
               </div>
-              <div class="insight-box">
-                <div class="insight-kicker">ENGINEERING &amp; BI DESIGN</div>
-                <p>Built an end-to-end <b>PySpark → Snowflake → dbt → Power BI</b> star schema uniting 3 UK public feeds (FCA Bi-Annual Complaints, FOS Firm Uphold Rates, BoE/ONS Macro) with lagged Bank Rate forecasting.</p>
+              <div class="note-block">
+                <h4>How it is built</h4>
+                <p>Raw public CSVs are cleaned in PySpark, loaded into Snowflake, and modelled in dbt across 22 staging, intermediate, and mart models with 103 automated schema and range checks.</p>
               </div>
-              <div class="insight-box highlight-box">
-                <div class="insight-kicker">DECISION OUTPUT</div>
-                <p>Surfaces bank-level conduct-risk red flags, next-quarter £ redress surge forecasts, and a <b>2,000-draw A/B Monte Carlo</b> proactive remediation model quantifying avoided FOS escalations.</p>
+              <div class="note-block">
+                <h4>Key output</h4>
+                <p>Compares complaint and uphold trends across 9 UK banks (including Monzo, Revolut, Barclays, and Lloyds) in Power BI, plus a 2,000-draw Monte Carlo simulation estimating remediation savings.</p>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- TAB 2: Star Schema & Lineage -->
-        <div class="tab-panel" id="tab-architecture">
-          <div class="lineage-grid">
-            <div class="stage-col">
-              <div class="stage-hdr">01 · RAW INGESTION</div>
-              <div class="node-card"><b>FCA Bi-Annual</b><span>Firm-level complaints</span></div>
-              <div class="node-card"><b>FOS Uphold Rates</b><span>Ombudsman escalations</span></div>
-              <div class="node-card"><b>BoE / ONS Macro</b><span>Bank Rate, Arrears, CPI</span></div>
-            </div>
-            <div class="stage-arrow">→</div>
-            <div class="stage-col">
-              <div class="stage-hdr">02 · PYSPARK + STG</div>
-              <div class="node-card cyan"><b>stg_fca_complaints</b><span>Type-cast &amp; deduplicated</span></div>
-              <div class="node-card cyan"><b>stg_fos_upholds</b><span>Firm slug normalised</span></div>
-              <div class="node-card cyan"><b>stg_boe_macro</b><span>Quarterly lag alignment</span></div>
-            </div>
-            <div class="stage-arrow">→</div>
-            <div class="stage-col">
-              <div class="stage-hdr">03 · DBT STAR SCHEMA</div>
-              <div class="node-card emerald"><b>fct_firm_quarter_summary</b><span>Core conduct-risk grain</span></div>
-              <div class="node-card emerald"><b>fct_remediation_ab_mc</b><span>2,000-draw Python dbt model</span></div>
-              <div class="node-card violet"><b>dim_firm · dim_product · dim_quarter</b><span>Conformed dimensions (6 seeds)</span></div>
-            </div>
-            <div class="stage-arrow">→</div>
-            <div class="stage-col">
-              <div class="stage-hdr">04 · POWER BI SEMANTIC</div>
-              <div class="node-card amber"><b>_Measures (DAX)</b><span>Ratio-of-SUMS uphold rates</span></div>
-              <div class="node-card amber"><b>Snowflake Import / M</b><span>Zero-drift governed views</span></div>
-              <div class="node-card amber"><b>Executive Drill-Through</b><span>9 UK banks &amp; neobanks</span></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- TAB 3: Production DAX -->
         <div class="tab-panel" id="tab-dax">
-          <div class="code-toolbar">
-            <span class="code-file">powerbi/measures.dax — Verified from github.com/PrakharCodee/FCA-Consumer-Duty</span>
-            <button class="pill-btn" id="copyDaxBtn" type="button">Copy DAX</button>
+          <div class="code-top">
+            <span class="mono-label">powerbi/measures.dax</span>
+            <button class="chip-btn" id="copyDaxBtn" type="button">Copy code</button>
           </div>
           <pre class="code-block" id="daxCode"><code>// Base volume measures (fact: fct_firm_quarter_summary)
 Complaints Opened =
@@ -242,7 +131,7 @@ FOS Upheld Cases =
 FOS Resolved Cases =
     SUM ( fct_firm_quarter_summary[fos_resolved_cases] )
 
-// Ratios: always ratio of SUMS, never average of ratios
+// Ratios calculated as ratio of sums rather than average of ratios
 FOS Uphold Rate =
     DIVIDE ( [FOS Upheld Cases], [FOS Resolved Cases] )
 
@@ -252,267 +141,248 @@ FCA Uphold Rate =
         SUM ( fct_firm_quarter_summary[fca_complaints_closed] )
     )
 
-// Escalation Pressure Index (FOS referrals per 1,000 FCA complaints)
 FOS Escalation Rate =
     DIVIDE ( [FOS New Cases], [Complaints Opened] )</code></pre>
         </div>
 
-        <!-- TAB 4: Automated dbt QA -->
-        <div class="tab-panel" id="tab-tests">
-          <pre class="code-block"><code>$ cd dbt &amp;&amp; dbt test --profiles-dir .
-Running with dbt=1.8 · Target: FCA_DUTY.MARTS (Snowflake / DuckDB twin)
-
-  [PASS] unique_dim_firm_firm_id ..................................... [OK]
-  [PASS] not_null_fct_firm_quarter_summary_firm_quarter_sk ........... [OK]
-  [PASS] relationships_fct_firm_quarter_summary_firm_id__dim_firm .... [OK]
-  [PASS] accepted_range_fos_uphold_rate_0_to_1 ....................... [OK]
-  [PASS] lag_selection_backtest_boe_bank_rate_quarters ............... [OK]
-  [PASS] fct_remediation_ab_monte_carlo_2000_draws_reconciled ........ [OK]
-
-Done. PASS=103  WARN=0  ERROR=0  SKIP=0  TOTAL=103
-All 22 models &amp; 6 reference seeds verified cleanly.</code></pre>
+        <div class="tab-panel" id="tab-pipeline">
+          <div class="pipeline-steps">
+            <div class="pipe-step">
+              <span class="step-num">1. Raw Sources</span>
+              <p>UK FCA bi-annual firm complaints, FOS uphold rates, and Bank of England / ONS macro series.</p>
+            </div>
+            <div class="pipe-step">
+              <span class="step-num">2. PySpark &amp; Staging</span>
+              <p>Type casting, deduplication, firm-name standardisation, and quarterly date alignment.</p>
+            </div>
+            <div class="pipe-step">
+              <span class="step-num">3. dbt Star Schema</span>
+              <p>Fact tables (<code>fct_firm_quarter_summary</code>, <code>fct_remediation_ab_mc</code>) and conformed dimensions verified by 103 tests.</p>
+            </div>
+            <div class="pipe-step">
+              <span class="step-num">4. Power BI Layer</span>
+              <p>Dedicated DAX measures table with firm-level drill-through views across 9 UK banks.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 5 UK & Analytics Projects Bento Grid -->
-    <section id="projects" class="section">
-      <div class="section-head">
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="section-header">
         <div>
-          <span class="mono-kicker">02 // VERIFIED GITHUB BUILDS (ZERO TOY DATASETS)</span>
-          <h2>Real UK &amp; Commercial Analytics Projects</h2>
+          <h2>Projects</h2>
+          <p class="section-sub">Public repositories and live deployments across data analytics and AI engineering.</p>
         </div>
         <div class="filter-bar" role="group" aria-label="Filter projects">
-          <button class="pill-btn active" data-filter="all">All (5)</button>
-          <button class="pill-btn" data-filter="bi">Power BI &amp; SQL</button>
-          <button class="pill-btn" data-filter="cloud">Snowflake &amp; dbt</button>
-          <button class="pill-btn" data-filter="forecast">Forecasting &amp; Stats</button>
+          <button class="chip-btn active" data-filter="all" type="button">All (8)</button>
+          <button class="chip-btn" data-filter="data" type="button">Data &amp; BI</button>
+          <button class="chip-btn" data-filter="ai" type="button">AI &amp; ML</button>
         </div>
       </div>
 
       <div class="projects-grid">
-        <article class="bento-card project-card" data-cats="bi cloud forecast">
-          <div class="proj-top">
-            <span class="proj-badge emerald">REGULATORY WAREHOUSE</span>
-            <a href="https://github.com/PrakharCodee/FCA-Consumer-Duty" target="_blank" rel="noopener" class="proj-link">GitHub ↗</a>
+        <article class="card project-card" data-cat="data">
+          <div class="project-head">
+            <h3>UK FCA Consumer Duty Redress Analysis</h3>
+            <a href="https://github.com/PrakharCodee/FCA-Consumer-Duty" target="_blank" rel="noopener">GitHub &rarr;</a>
           </div>
-          <h3>UK FCA Consumer Duty Redress Engine</h3>
-          <p>PySpark → Snowflake → dbt star-schema warehouse uniting FCA complaints, FOS uphold rates, and BoE/ONS macro data with a 2,000-draw A/B Monte Carlo remediation model.</p>
-          <div class="proj-stat-row">
-            <span><b>22</b> dbt models</span>
-            <span><b>103</b> QA tests</span>
-            <span><b>9</b> UK banks</span>
-          </div>
-          <div class="tag-row">
-            <span>PySpark</span><span>Snowflake</span><span>dbt</span><span>Power BI</span><span>DAX</span>
+          <p>Built a Snowflake and dbt warehouse (22 models, 103 data tests) combining UK FCA complaints, Ombudsman uphold rates, and Bank of England data to compare bank complaint trends in Power BI.</p>
+          <div class="tags">
+            <span>Snowflake</span><span>dbt</span><span>PySpark</span><span>SQL</span><span>Power BI</span>
           </div>
         </article>
 
-        <article class="bento-card project-card" data-cats="bi">
-          <div class="proj-top">
-            <span class="proj-badge cyan">E-COMMERCE · 1.06M ROWS</span>
-            <a href="https://github.com/PrakharCodee/Cust-Behavior-Analysis" target="_blank" rel="noopener" class="proj-link">GitHub ↗</a>
+        <article class="card project-card" data-cat="ai">
+          <div class="project-head">
+            <h3>AstraVeda: Production FastAPI &amp; LLM Web App</h3>
+            <a href="https://astraveda.uk/" target="_blank" rel="noopener">Live Site &rarr;</a>
           </div>
-          <h3>Customer Behaviour &amp; RFM Lifecycle Analysis</h3>
-          <p>Investigated 1,061,163 UK online retail transactions (£19.43M net revenue) using SQL CTEs &amp; window functions to quantify repeat-purchase funnels, RFM segments, and cancellation margin erosion.</p>
-          <div class="proj-stat-row">
-            <span><b>1.06M</b> rows</span>
-            <span><b>£19.43M</b> net rev</span>
-            <span><b>SQL</b> RFM cohorts</span>
+          <p>Built and deployed a FastAPI and LLM web application in production with JSON output checks, multi-model fallback, automated tests, and Stripe and Razorpay payment webhooks.</p>
+          <div class="tags">
+            <span>FastAPI</span><span>Python</span><span>LLMs</span><span>Stripe</span><span>SQLite</span>
           </div>
-          <div class="tag-row">
+        </article>
+
+        <article class="card project-card" data-cat="ai">
+          <div class="project-head">
+            <h3>ResearchGPT: Custom Transformer &amp; Hybrid RAG</h3>
+            <a href="https://github.com/PrakharCodee/Research-gpt" target="_blank" rel="noopener">GitHub &rarr;</a>
+          </div>
+          <p>Built a decoder-only GPT model from scratch in PyTorch with a custom BPE tokenizer, plus an arXiv Hybrid RAG app (FAISS, BM25, QLoRA fine-tuned 3B model) that adds inline citations and refuses to guess when evidence is missing.</p>
+          <div class="tags">
+            <span>PyTorch</span><span>FAISS</span><span>BM25</span><span>QLoRA</span><span>RAG</span>
+          </div>
+        </article>
+
+        <article class="card project-card" data-cat="data">
+          <div class="project-head">
+            <h3>UK Retail Customer Retention Analysis</h3>
+            <a href="https://github.com/PrakharCodee/Cust-Behavior-Analysis" target="_blank" rel="noopener">GitHub &rarr;</a>
+          </div>
+          <p>Analysed 1.06 million UK online retail transactions (UCI Online Retail II) using SQL CTEs and window functions, cleaning cancellations and returns to build repeat-purchase cohorts and RFM segments.</p>
+          <div class="tags">
             <span>SQL</span><span>Python</span><span>SQLite</span><span>RFM</span><span>Cohorts</span>
           </div>
         </article>
 
-        <article class="bento-card project-card" data-cats="forecast">
-          <div class="proj-top">
-            <span class="proj-badge violet">UK GRID · TIME-SERIES</span>
-            <a href="https://github.com/PrakharCodee/GB-Carbon-Scheduling" target="_blank" rel="noopener" class="proj-link">GitHub ↗</a>
+        <article class="card project-card" data-cat="data">
+          <div class="project-head">
+            <h3>UK Food Hygiene Compliance Monitor</h3>
+            <a href="https://github.com/PrakharCodee/Food-Compliance-Monitor" target="_blank" rel="noopener">GitHub &rarr;</a>
           </div>
-          <h3>GB Electricity Carbon Scheduling</h3>
-          <p>Analysed 17,520 half-hourly UK NESO carbon-intensity observations across 361 complete days; modelled 35.35% lower emissions (2,046.1 kg CO₂) validated via MAE/RMSE and 7-day block bootstrapping.</p>
-          <div class="proj-stat-row">
-            <span><b>17,520</b> obs</span>
-            <span><b>-35.35%</b> CO₂</span>
-            <span><b>31.5–39%</b> CI</span>
-          </div>
-          <div class="tag-row">
-            <span>Python</span><span>SQL</span><span>Bootstrap CI</span><span>MAE/RMSE</span>
+          <p>Pulled 38,451 UK Food Standards Agency records across 6 English cities via REST API and built a Power BI view to help prioritise food safety inspections across 9 business types.</p>
+          <div class="tags">
+            <span>Python</span><span>REST API</span><span>SQL</span><span>Power BI</span>
           </div>
         </article>
 
-        <article class="bento-card project-card" data-cats="bi forecast">
-          <div class="proj-top">
-            <span class="proj-badge amber">HM LAND REGISTRY</span>
-            <a href="https://github.com/PrakharCodee/Housing-Market-Monitor" target="_blank" rel="noopener" class="proj-link">GitHub ↗</a>
+        <article class="card project-card" data-cat="ai">
+          <div class="project-head">
+            <h3>Deep Learning Optimizer Benchmark (CIFAR-10)</h3>
+            <a href="https://huggingface.co/PrakharCodee/Cifar_Benchmark" target="_blank" rel="noopener">Hugging Face &rarr;</a>
           </div>
-          <h3>England &amp; Wales Housing Market Monitor</h3>
-          <p>Processed 152,325 HM Land Registry HPI records (40,576 LA calendar rows since 2016) across 317 local authorities, flagging 51 declining markets with 3-month reporting-lag sensitivity checks.</p>
-          <div class="proj-stat-row">
-            <span><b>317</b> UK areas</span>
-            <span><b>51</b> flagged</span>
-            <span><b>100%</b> reconciled</span>
-          </div>
-          <div class="tag-row">
-            <span>Python</span><span>SQL</span><span>Time-Series</span><span>Power BI</span>
+          <p>Compared Muon, AdamW, and SGD optimizers on CIFAR-10 using ResNet-18 and ResNet-32, where Cautious Muon reached 94.7% test accuracy and converged much faster than SGD.</p>
+          <div class="tags">
+            <span>PyTorch</span><span>ResNet</span><span>Muon</span><span>AdamW</span>
           </div>
         </article>
 
-        <article class="bento-card project-card" data-cats="bi">
-          <div class="proj-top">
-            <span class="proj-badge emerald">PAGINATED UK GOV API</span>
-            <a href="https://github.com/PrakharCodee/Food-Compliance-Monitor" target="_blank" rel="noopener" class="proj-link">GitHub ↗</a>
+        <article class="card project-card" data-cat="data">
+          <div class="project-head">
+            <h3>GB Electricity Carbon Scheduling</h3>
+            <a href="https://github.com/PrakharCodee/GB-Carbon-Scheduling" target="_blank" rel="noopener">GitHub &rarr;</a>
           </div>
-          <h3>UK Food Hygiene Compliance Monitor</h3>
-          <p>Ingested 38,451 UK Food Standards Agency FHRS records across 6 English city authorities via paginated API, applying Wilson intervals and 9-business-type standardisation for Power BI review queues.</p>
-          <div class="proj-stat-row">
-            <span><b>38,451</b> records</span>
-            <span><b>6</b> UK cities</span>
-            <span><b>1,677</b> low-rated</span>
+          <p>Analysed 17,520 half-hourly UK NESO carbon-intensity records across 361 complete days, showing 35.35% lower emissions (31.5% to 39.0% 7-day block bootstrap interval) from forecast-scheduled workloads.</p>
+          <div class="tags">
+            <span>Python</span><span>SQL</span><span>Time-Series</span><span>Bootstrap CI</span>
           </div>
-          <div class="tag-row">
-            <span>REST API</span><span>SQL</span><span>Python</span><span>Power BI</span><span>Data Quality</span>
+        </article>
+
+        <article class="card project-card" data-cat="data">
+          <div class="project-head">
+            <h3>England &amp; Wales Housing Market Monitor</h3>
+            <a href="https://github.com/PrakharCodee/Housing-Market-Monitor" target="_blank" rel="noopener">GitHub &rarr;</a>
+          </div>
+          <p>Processed 152,325 HM Land Registry HPI records across 317 local authorities, flagging 51 declining markets with 3-month reporting-lag sensitivity checks.</p>
+          <div class="tags">
+            <span>Python</span><span>SQL</span><span>Power BI</span><span>HM Land Registry</span>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- Commercial Experience & UK Leadership -->
-    <section id="experience" class="section">
-      <div class="section-head">
+    <!-- Experience & Education -->
+    <section class="section" id="experience">
+      <div class="section-header">
         <div>
-          <span class="mono-kicker">03 // COMMERCIAL DELIVERY &amp; UK GOVERNANCE</span>
           <h2>Experience &amp; Education</h2>
+          <p class="section-sub">Commercial roles in India and postgraduate study and leadership in the UK.</p>
         </div>
       </div>
 
-      <div class="exp-grid">
-        <div class="bento-card exp-card">
-          <div class="exp-header">
+      <div class="exp-stack">
+        <article class="card exp-card">
+          <div class="exp-top">
             <div>
               <h3>Mu Sigma</h3>
-              <div class="exp-role">Data Scientist — Fortune 500 Banking &amp; Retail/CPG Analytics</div>
+              <p class="role-title">Data &amp; Decision Scientist, Banking &amp; Retail</p>
             </div>
-            <span class="exp-date">Aug 2023 – Jan 2025 · Bangalore</span>
+            <span class="date-label">Aug 2023 - Jan 2025 &middot; Bangalore, India</span>
           </div>
-          <ul class="exp-list">
-            <li>Investigated high-materiality finance data defects (<b>$3M–$6M/hour</b> potential loss exposure) for a <b>Tier-1 global bank</b>; built auditable SQL/Python controls across <b>8 feeds</b> remediating <b>42 issues</b> (15 closed in 12 wks), cutting validation exceptions <b>30%</b> (100 → 70/1,000) and saving <b>6 hrs/week</b>.</li>
-            <li>Owned Power BI semantic models, optimised DAX (<code>CALCULATE</code>, time-intelligence), Power Query &amp; drill-through views — cutting weekly executive reporting prep by <b>45%</b> (20 → 11 hrs/week).</li>
-            <li>Defined <b>18 governed commercial KPIs</b> and unified 5 feeds into a SQL star-schema model across Fortune 500 retail &amp; CPG engagements (<b>-12 hrs/month</b> reconciliation).</li>
-            <li>Built SQL/Python retention cohorts &amp; evaluated A/B interventions supporting a <b>15% relative churn reduction</b> (8.0% → 6.8%), plus an XGBoost demand forecast cutting holdout RMSE by <b>25%</b>.</li>
+          <ul class="plain-list">
+            <li>Analysed customer cohorts and drop-off points in SQL and Python to identify 4 high-risk segments, working with business teams on retention tests that helped reduce churn from 8.0% to 6.8% over two quarters.</li>
+            <li>Built and maintained Power BI dashboards (DAX, Power Query, drill-through views) for global retail teams, reducing weekly report prep from 20 hours to 11 hours.</li>
+            <li>Worked with commercial stakeholders to define 18 core KPIs and combine 5 sales and operations feeds into a star-schema SQL model, saving 12 hours of manual reconciliation each month.</li>
+            <li>Investigated recurring finance data errors across 8 feeds for a banking client and wrote automated SQL and Python checks that resolved 42 issues, cutting validation errors from 100 to 70 per 1,000 records and saving 6 hours/week.</li>
+            <li>Built Python and SQL demand-forecasting models (XGBoost and lag features) that reduced holdout forecast error by 25% compared to a 7-day moving average baseline.</li>
           </ul>
+        </article>
+
+        <article class="card exp-card">
+          <div class="exp-top">
+            <div>
+              <h3>Agrocel Pvt. Ltd.</h3>
+              <p class="role-title">Operations Analyst, Manufacturing Team</p>
+            </div>
+            <span class="date-label">Jan 2023 - Aug 2023 &middot; Gujarat, India</span>
+          </div>
+          <ul class="plain-list">
+            <li>Used Excel PivotTables and Power Query to review 15 manufacturing defect cases, helping the operations team fix 30 issues and reduce repeat defects by 10%.</li>
+            <li>Built an Excel defect tracker and standardised monthly reporting for site managers, saving about 15 hours each month.</li>
+          </ul>
+        </article>
+
+        <article class="card exp-card">
+          <div class="exp-top">
+            <div>
+              <h3>University of Exeter</h3>
+              <p class="role-title">Department Officer, Computer Science (Part-Time, Elected)</p>
+            </div>
+            <span class="date-label">Sep 2025 - Jun 2026 &middot; Exeter, UK</span>
+          </div>
+          <ul class="plain-list">
+            <li>Analysed 15 student feedback datasets (500+ responses) in SQL and Python and shared findings with faculty, helping secure 5 new GPU virtual machines and clearer module prerequisites.</li>
+            <li>Led 10 student reps supporting around 1,000 Computer Science students and represented Exeter at UK NUS conferences.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="edu-grid">
+        <div class="card edu-card">
+          <h3>University of Exeter</h3>
+          <p class="role-title">MSc Generative Artificial Intelligence (Merit)</p>
+          <span class="date-label">Sep 2025 - Dec 2026 &middot; Exeter, UK</span>
         </div>
-
-        <div class="exp-side">
-          <div class="bento-card exp-card compact">
-            <div class="exp-header">
-              <div>
-                <h3>University of Exeter</h3>
-                <div class="exp-role">Department Officer — Computer Science (Part-Time Elected Leadership)</div>
-              </div>
-              <span class="exp-date">Sep 2025 – Jun 2026 · Exeter, UK</span>
-            </div>
-            <ul class="exp-list">
-              <li>Analysed <b>15 course feedback datasets</b> (<b>500+</b> respondents) in SQL &amp; Python — driving faculty adoption of stricter CS prerequisites and procurement of <b>5 new GPU-enabled VMs</b>.</li>
-              <li>Directed <b>10 student reps</b> serving <b>~1,000</b> CS students and represented Exeter at UK NUS conferences.</li>
-            </ul>
-          </div>
-
-          <div class="bento-card exp-card compact">
-            <div class="exp-header">
-              <div>
-                <h3>Agrocel Pvt. Ltd.</h3>
-                <div class="exp-role">Engineering Consultant — Central Manufacturing Team</div>
-              </div>
-              <span class="exp-date">Jan 2023 – Aug 2023 · India</span>
-            </div>
-            <ul class="exp-list">
-              <li>Advanced Excel (PivotTables, Power Query) root-cause analysis across <b>15 manufacturing cases</b> resolving <b>30 defects</b> (<b>-10%</b> recurrence) and saving <b>15 hrs/month</b> via automated KPI tracking.</li>
-            </ul>
-          </div>
-
-          <div class="bento-card edu-card">
-            <div class="mono-kicker">EDUCATION</div>
-            <div class="edu-item">
-              <b>MSc — Generative Artificial Intelligence</b>
-              <span>University of Exeter · Sep 2025 – Dec 2026 · <strong class="text-emerald">Merit Awarded</strong></span>
-            </div>
-            <div class="edu-item">
-              <b>B.Tech — Mechanical Engineering</b>
-              <span>Vellore Institute of Technology (VIT) · Aug 2023</span>
-            </div>
-          </div>
+        <div class="card edu-card">
+          <h3>Vellore Institute of Technology (VIT)</h3>
+          <p class="role-title">B.Tech. Mechanical Engineering</p>
+          <span class="date-label">Aug 2023 &middot; India</span>
         </div>
       </div>
     </section>
 
-    <!-- Verified Technical Stack -->
-    <section id="stack" class="section">
-      <div class="section-head">
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="section-header">
         <div>
-          <span class="mono-kicker">04 // 100% VERIFIED PRODUCTION STACK</span>
-          <h2>Technical Capabilities</h2>
+          <h2>Skills</h2>
         </div>
       </div>
 
-      <div class="stack-grid">
-        <div class="bento-card stack-card">
-          <h4>Programming &amp; Warehousing</h4>
-          <div class="tag-row">
-            <span>SQL (CTEs, Window Functions)</span><span>Python (pandas, NumPy, XGBoost)</span>
-            <span>Snowflake</span><span>PySpark</span><span>dbt</span><span>Airflow</span>
-            <span>ETL / ELT Pipelines</span><span>SQLite</span><span>Advanced Excel (Power Query)</span>
-          </div>
+      <div class="skills-grid">
+        <div class="card skill-card">
+          <h3>Data &amp; BI</h3>
+          <p>SQL (CTEs, window functions, query tuning), Power BI (DAX, Power Query), Excel (PivotTables, XLOOKUP), Snowflake, dbt, SQLite, ETL pipelines, star-schema modelling, A/B testing, cohort and churn analysis.</p>
         </div>
-
-        <div class="bento-card stack-card">
-          <h4>Business Intelligence &amp; MI</h4>
-          <div class="tag-row">
-            <span>Power BI (Semantic Modelling)</span><span>DAX (CALCULATE, Time-Intelligence)</span>
-            <span>Power Query</span><span>Star &amp; Snowflake Schema</span>
-            <span>KPI Framework Design</span><span>Executive MI &amp; Drill-Through</span>
-          </div>
+        <div class="card skill-card">
+          <h3>Machine Learning &amp; LLMs</h3>
+          <p>Python (pandas, NumPy), PyTorch, scikit-learn, XGBoost, LightGBM, time-series forecasting, Hybrid RAG (FAISS, BM25), OpenAI and Gemini APIs, structured JSON validation, QLoRA fine-tuning.</p>
         </div>
-
-        <div class="bento-card stack-card">
-          <h4>Analytics, QA &amp; Delivery</h4>
-          <div class="tag-row">
-            <span>A/B Testing &amp; Experimentation</span><span>Churn &amp; Cohort Analysis</span>
-            <span>Time-Series Forecasting</span><span>Data Quality &amp; Governance</span>
-            <span>Root-Cause Analysis</span><span>Google Analytics</span>
-            <span>Git / GitHub</span><span>Jira</span><span>Confluence</span><span>Agile / Scrum</span>
-          </div>
+        <div class="card skill-card">
+          <h3>Backend &amp; Workflow</h3>
+          <p>FastAPI, REST APIs, Docker, PySpark, Airflow, MLflow, Oracle Cloud (OCI), Linux, Git, GitHub Actions, pytest, Jira.</p>
         </div>
       </div>
     </section>
 
-    <!-- Recruiter CTA Footer -->
-    <footer class="bento-card footer-cta">
-      <div>
-        <span class="mono-kicker">&gt; READY TO START IMMEDIATELY · UK GRADUATE VISA</span>
-        <h2>Hiring a UK Data or BI Analyst?</h2>
-        <p>Full UK right to work (no sponsorship needed to start) · Open to relocate anywhere in the UK.</p>
+    <!-- Contact -->
+    <footer class="footer-section" id="contact">
+      <div class="card contact-card">
+        <div>
+          <h2>Get in touch</h2>
+          <p>Based in Exeter and open to relocating anywhere in the UK. Full UK right to work with no sponsorship required.</p>
+        </div>
+        <div class="action-row">
+          <a href="mailto:prakharsharma.contact@gmail.com" class="btn btn-primary">prakharsharma.contact@gmail.com</a>
+          <a href="assets/Prakhar_Sharma_CV.pdf" target="_blank" rel="noopener" class="btn btn-secondary">Data Analyst CV</a>
+          <a href="assets/Prakhar_Sharma_ML_AI_CV.pdf" target="_blank" rel="noopener" class="btn btn-secondary">AI &amp; ML CV</a>
+        </div>
       </div>
-      <div class="hero-cta-row">
-        <a href="mailto:prakharsharma.contact@gmail.com" class="btn btn-primary">Email Prakhar →</a>
-        <a href="assets/Prakhar_Sharma_CV.pdf" download class="btn btn-ghost">Download 1-Page CV</a>
-        <a href="https://www.linkedin.com/in/prakhar-sharma-a792b81b8" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn ↗</a>
-      </div>
+      <p class="copyright">&copy; 2026 Prakhar Sharma</p>
     </footer>
   </main>
-
-  <!-- Interactive Command Palette Modal (Ctrl+K) -->
-  <div class="cmd-modal" id="cmdModal" role="dialog" aria-modal="true" aria-hidden="true">
-    <div class="cmd-dialog">
-      <div class="cmd-input-wrap">
-        <span class="cmd-prompt">&gt;</span>
-        <input type="text" id="cmdInput" placeholder="Jump to: fca, dax, schema, cv, github, email..." autocomplete="off" />
-        <kbd>ESC</kbd>
-      </div>
-      <ul class="cmd-list" id="cmdList"></ul>
-    </div>
-  </div>
 
   <script src="app.js"></script>
 </body>
